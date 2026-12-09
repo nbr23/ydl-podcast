@@ -2,13 +2,10 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "packageRules": [
     {
+      "matchManagers": ["pep621"],
       "matchPackageNames": ["yt-dlp"],
       "rangeStrategy": "bump",
-      "postUpgradeTasks": {
-        "commands": ["uv version --bump minor --no-sync"],
-        "fileFilters": ["pyproject.toml", "uv.lock"],
-        "executionMode": "branch"
-      }
+      "bumpVersion": "minor"
     }
   ]
 }
