@@ -4,7 +4,7 @@
     {
       "matchManagers": ["pep621"],
       "matchPackageNames": ["yt-dlp"],
-      "rangeStrategy": "bump",
+      "rangeStrategy": "update-lockfile",
       "bumpVersion": "minor"
     }
   ]
