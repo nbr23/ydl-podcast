@@ -374,7 +374,7 @@ wheels = [
 
 [[package]]
 name = "ydl-podcast"
-version = "1.27.0"
+version = "1.28.0"
 source = { editable = "." }
 dependencies = [
     { name = "jinja2" },
@@ -399,7 +399,7 @@ requires-dist = [
     { name = "pillow", specifier = "==13.0.0" },
     { name = "pyyaml", specifier = "==6.0.4" },
     { name = "youtube-dl", marker = "extra == 'youtube-dl'" },
-    { name = "yt-dlp", specifier = ">=2026.12.6" },
+    { name = "yt-dlp", specifier = ">=2026.12.12" },
 ]
 provides-extras = ["yt-dlp", "youtube-dl"]
 
